@@ -1,4 +1,4 @@
-const BACKEND_URL = "https://unrhythmically-stylar-ari.ngrok-free.dev";
+const BACKEND_URL = "https://deepguard-l9b3.onrender.com/";
 
 // ── Context menu setup ────────────────────────────────────────────────────────
 
